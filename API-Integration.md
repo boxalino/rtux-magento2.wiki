@@ -6,6 +6,8 @@ In order to make the API call with the use of the [rtux-api-php](https://github.
 
 Custom accessors have been created for the [Block](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/Block.php), [Facet](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/Facet.php) and [FacetValue](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/FacetValue.php) data-sources. This adapts the Boxalino Layout Blocks structure to the properties Magento2 is familiar with.
 
+***
+
 ## Request
 
 The request component is documented in the [rtux-api-php](https://github.com/boxalino/rtux-api-php/wiki/Request) wiki.
@@ -32,6 +34,8 @@ The Magento2 request parameters used for listing, sorting, view, etc have been c
 There is a list of generic filters applied for most requests (visibility, category, status, etc) which are located in the [ContextTrait](ContextTrait). The values are defined in the contexts.
 
 
+***
+
 ## API Call
 
 The API call is done by the [ApiCallServiceInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/ApiCallServiceInterface.php) which is a dependency. In the current repository it is used the logic from the rtux-api-php [ApiCallService](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/ApiCallService.php).
@@ -39,6 +43,8 @@ The API call is done by the [ApiCallServiceInterface](https://github.com/boxalin
 The API call returns the ResponseDefinitionInterface object which is further used as is or transformed in the [ApiResponsePageInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Page/ApiResponsePageInterface.php) element.
 
 If the request fails - the service has the **fallback** flag set to "true".
+
+***
 
 ## Response
 
