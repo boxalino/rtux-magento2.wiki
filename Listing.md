@@ -45,4 +45,12 @@ This is achieved by having the child block (product item) implement the [ApiProd
 
 This is a clean strategy that can be replicated for other listing types (ex: blog articles)
 
-## 
+## API - Magento2 sample
+
+Based on the above motivation, the following block types can be re-used within the definition of the Boxalino Layout Blocks which are used on the narrative layout:
+1. [API ListProduct](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ListProduct.php), implements ApiListingBlockAccessorInterface; it does not extend the Magento2 ListProduct blocks; the proposed template in the integration repository is very similar to the default Magento2 template.
+2. [API Product Item Block](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Item/Block.php), implements ApiProductBlockAccessorInterface and is expected to have access to a product via _getProduct()_; the product is set from the parent block (ex: API ListProduct) which has a loaded collection; to ensure a fallback, it extends the Magento2 Item\Block.
+3. [API Toolbar](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Toolbar.php): Due to the _recommended_ atomic design of the narrative layout, the toolbar itself is a wrapper for the pagination/sorter and other elements. 
+4. [API Sorter](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Sorting.php) can be used with the default Magento2 template (Magento_Catalog::product/list/toolbar/sorter.phtml). The active sorting options are accessed via the model [ApiSortingModelInterface](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiSorting.php) which accesses the Boxalino bx-sort accessor.
+5. [API Pager](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Pager.php) extends the Magento2 theme pager and can be used with the default Magento2 template. Because Toolbar and Pager blocks have been isolated, some functions have been migrated.
+
