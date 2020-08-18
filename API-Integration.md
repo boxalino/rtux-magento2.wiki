@@ -48,6 +48,10 @@ If the request fails - the service has the **fallback** flag set to "true".
 
 ## Response
 
-### Definition
+The response is processed as described in the [rtux-api-php wiki](https://github.com/boxalino/rtux-api-php/wiki/Response).
+
 
 ### Fallback strategy
+As a practice in the [rtux-integration-magento2](https://github.com/boxalino/rtux-integration-magento2), in order to ensure a fallback strategy, the block used to make the API call extends the default Magento2 block.
+
+Please follow the code comments from the integration repository use-cases.
