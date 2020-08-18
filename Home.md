@@ -9,4 +9,4 @@ Before continuing, make sure that:
 2. the Boxalino account has an active data index (be it development or production)
 3. the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
 
-For the technical reference of the API, please check the [rtux-api-php repository wiki](https://github.com/boxalino/rtux-api-php/wiki)
+For the technical reference of the API, please check the [rtux-api-php wiki](https://github.com/boxalino/rtux-api-php/wiki)
