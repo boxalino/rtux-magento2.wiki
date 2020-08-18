@@ -1,1 +1,32 @@
 # Magento2 API Call
+
+## DI
+
+In order to make the API call with the use of the [rtux-api-php](https://github.com/boxalino/rtux-api-php) repository, the dependencies have been declared in the [di.xml](https://github.com/boxalino/rtux-magento2/blob/master/etc/di.xml)
+
+Custom accessors have been created for the [Block](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/Block.php), [Facet](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/Facet.php) and [FacetValue](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/FacetValue.php) data-sources. This adapts the Boxalino Layout Blocks structure to the properties Magento2 is familiar with.
+
+## Request
+
+The request component is documented in the [rtux-api-php](https://github.com/boxalino/rtux-api-php/wiki/Request) wiki.
+
+### Request Transformer
+
+A Magento2 request is of type \Magento\Framework\App\RequestInterface.
+The API has a DI for a [RequestInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/RequestInterface.php) which is used by the [RequestTransformer](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Request/RequestTransformer.php) to create the JSON parameters required (as seen [here](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/RequestTransformerAbstract.php#L97)).
+
+For the context of the API, the Magento2 request is wrapped in the [Request](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Request/Request.php). 
+
+### Profile&Session
+
+The profile ID and session ID are required properties and are retrieved from the **cemv** and **cems** cookies.
+
+When a visitor has it`s first encounter with the e-shop on a page _without_ a narrative integrated on it, the cookie is created by the Narrative JS tracker; otherwise, the cookies are managed with the use of an [SetApiCookieObserver](https://github.com/boxalino/rtux-magento2/blob/master/Observer/SetApiCookieObserver.php).
+
+### Request Parameters
+
+The Magento2 request parameters used for listing, sorting, view, etc have been collected in the [RequestParametersTrait](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Util/RequestParametersTrait.php) which is reused throughout the repository.
+
+### Request Filters
+
+There is a list of generic filters applied for most requests (visibility, category, status, etc) which are located in the [ContextTrait](ContextTrait). The values are defined in the contexts.
