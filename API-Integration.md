@@ -17,7 +17,7 @@ The API has a DI for a [RequestInterface](https://github.com/boxalino/rtux-api-p
 
 For the context of the API, the Magento2 request is wrapped in the [Request](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Request/Request.php). 
 
-### Profile&Session
+### Profile & Session
 
 The profile ID and session ID are required properties and are retrieved from the **cemv** and **cems** cookies.
 
@@ -30,3 +30,18 @@ The Magento2 request parameters used for listing, sorting, view, etc have been c
 ### Request Filters
 
 There is a list of generic filters applied for most requests (visibility, category, status, etc) which are located in the [ContextTrait](ContextTrait). The values are defined in the contexts.
+
+
+## API Call
+
+The API call is done by the [ApiCallServiceInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/ApiCallServiceInterface.php) which is a dependency. In the current repository it is used the logic from the rtux-api-php [ApiCallService](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/ApiCallService.php).
+
+The API call returns the ResponseDefinitionInterface object which is further used as is or transformed in the [ApiResponsePageInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Page/ApiResponsePageInterface.php) element.
+
+If the request fails - the service has the **fallback** flag set to "true".
+
+## Response
+
+### Definition
+
+### Fallback strategy
