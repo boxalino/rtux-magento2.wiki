@@ -1,0 +1,17 @@
+# Framework layer structure
+
+The Magento2 plugin is structured in the following way:
+
+1. **Api**      : Magento2 interfaces to allow the integrators team to define their own dependencies in the integration layer; the blocks and models within the repository are implementing the interfaces; 
+2. **Block**    : 
+ * in the [Api](https://github.com/boxalino/rtux-magento2/tree/master/Block/Api) path are the generic API blocks which are rendering recursively the content: [Block](https://github.com/boxalino/rtux-magento2/blob/master/Block/Api/Block.php) has access to itself and the children blocks (getBlocks()); the base template in use is [Boxalino_RealTimeUserExperience::api/block.phtml](https://github.com/boxalino/rtux-magento2/blob/master/view/frontend/templates/api/block.phtml); [Response](https://github.com/boxalino/rtux-magento2/blob/master/Block/Api/Response.php) represents a Magento2 block with the ApiResponsePageInterface details/accessor;
+  * in [Layout](https://github.com/boxalino/rtux-magento2/tree/master/Block/Layout) are sample of blocks that displays the blocks from other response segments which are defined by the "position" property.
+  * the [Catalog](https://github.com/boxalino/rtux-magento2/tree/master/Block/Catalog/Product) will assist the integration team in rendering listing/navigation/product-context layout blocks (pagination, sorting, toolbar, items, etc). They can be declared as "type" on the Boxalino Layout Block properties. 
+   * in [LayeredNavigation](https://github.com/boxalino/rtux-magento2/tree/master/Block/LayeredNavigation) are the blocks used to replace the Magento2 layeredNavigation (filter, state, view);
+3. **Helper**   : used to access ocnfigurations (for [JS/view](https://github.com/boxalino/rtux-magento2/blob/master/Helper/Js/Configuration.php) or [API/server-side](https://github.com/boxalino/rtux-magento2/blob/master/Helper/Api/Configuration.php))
+4. **Model**    : data-contracts to handle Magento2 & API sources; ex: [Response Content](https://github.com/boxalino/rtux-magento2/tree/master/Model/Response/Content) models can be used for Boxalino Layout Block definitions (facet, product collection, sorting, etc)
+5. **Observer** : the Boxalino works with the cemv&cems cookies which have to exist on the store. these cookies are set with the use of an [observer](https://github.com/boxalino/rtux-magento2/blob/master/Observer/SetApiCookieObserver.php)
+6. **Registry** : data-objects that act as a registry for the API response / API response view; they have to be declared in the integration layer;
+7. **Service**  : follows the structure for the rtux-api-php dependency in order to assist the integration (ex: [RequestParameters](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Util/RequestParametersTrait.php) to interpret M1 parameters; [AccessorHandler](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Util/AccessorHandler.php) to access Magento2 models as declared in the Boxalino Layout Blocks, etc)
+8. **etc**      : declares the major dependencies as required for the rtux-api-php repository; custom accessors have been declared for the facets and blocks to fit Magento2 organically.
+9. **view**     : base templates for tracker, js and block. these templates are used further in the integration layer to enable certain features.
