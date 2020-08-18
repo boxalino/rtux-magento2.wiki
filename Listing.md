@@ -45,7 +45,7 @@ This is achieved by having the child block (product item) implement the [ApiProd
 
 This is a clean strategy that can be replicated for other listing types (ex: blog articles)
 
-## API - Magento2 sample
+## API to Magento2 definitions
 
 Based on the above motivation, the following block types can be re-used within the definition of the Boxalino Layout Blocks which are used on the narrative layout:
 1. [API ListProduct](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ListProduct.php), implements ApiListingBlockAccessorInterface; it does not extend the Magento2 ListProduct blocks; the proposed template in the integration repository is very similar to the default Magento2 template.
