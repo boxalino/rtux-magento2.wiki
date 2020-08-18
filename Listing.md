@@ -15,6 +15,8 @@ The above elements can be mapped to Boxalino response accessors as well:
 3. _bx-pagination_ for pagination
 4. _bx-sort_ for the sorter
 
+**The blocks & rendering strategy part of the repository is used as guideline. The integrator has the responsibility to decide on how the JSON response is displayed. Make use of the additional code comments in order to make a decision or to get technical insight into the chosen strategy.**
+
 ## API Blocks
 
 As presented in the [integration repository](https://github.com/boxalino/rtux-integration-magento2) JSON samples, the recommended structure for a Magento2 Layout Block includes 2 other properties which are used in order to mock a layout block generation:
@@ -32,10 +34,15 @@ In order to assist the integration, the most common functions can be accessed vi
 
 Each API Block has access to create the children blocks (accessed via _ public function getBlocks()_).
 Each API Block has access to its` own definition (_public function getBlock()_);
-
 The function that creates the block is the 
 `public function getApiBlock(ApiBlockAccessorInterface $block) : ?ApiRendererInterface;`
-This can be redeclared in each block type as the parent block (ex: [ListProduct](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ListProduct.php)) is aware of the type of children it renders (ex: [Item\Block](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Item/Block.php) ). This is achieved by having the child block (product item) implement the [ApiProductBlockAccessorInterface](https://github.com/boxalino/rtux-magento2/blob/master/Api/ApiProductBlockAccessorInterface.php). 
+
+The ApiBlockTrait has a base generic function declaration but, as a practice, because the blocks provided have dedicated use, the `public function getApiBlock` is then redeclared in some of the blocks.
+
+This is done because the parent block is aware of the type of children it renders (ex: [ListProduct](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ListProduct.php) expects [Item\Block](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Item/Block.php), the [Navigation](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Navigation.php) block expects to render an [facet renderer](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Filter.php) and a [state child](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/State.php)). 
+
+This is achieved by having the child block (product item) implement the [ApiProductBlockAccessorInterface](https://github.com/boxalino/rtux-magento2/blob/master/Api/ApiProductBlockAccessorInterface.php), the state child - [ApiSelectedFacetListBlockAccessorInterface](https://github.com/boxalino/rtux-magento2/blob/master/Api/ApiSelectedFacetListBlockAccessorInterface.php), the facet renderer - [ApiFacetListBlockAccessorInterface](https://github.com/boxalino/rtux-magento2/blob/master/Api/ApiFacetListBlockAccessorInterface.php), etc.
 
 This is a clean strategy that can be replicated for other listing types (ex: blog articles)
 
+## 
