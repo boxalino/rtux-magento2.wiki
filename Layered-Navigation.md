@@ -34,3 +34,5 @@ The blocks provided under the [LayeredNavigation](https://github.com/boxalino/rt
 
 Thanks to a narrative integration, the facets view can be as diverse as desired.
 This can be achieved by extending the Filter block in order to decide what template to be renderered based on different facet properties configured in Boxalino Intelligence Admin.
+
+Check the integration guidelines for some generic samples.
