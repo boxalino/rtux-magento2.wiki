@@ -20,7 +20,7 @@ This is desired in order for other Magento2 integrators to feel comfortable oper
 The blocks provided under the [LayeredNavigation](https://github.com/boxalino/rtux-magento2/tree/master/Block/LayeredNavigation) namespace have been designed to organically work on a Magento2 e-shop.
 
 1. [Boxalino\RealTimeUserExperience\Block\LayeredNavigation\Navigation](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Navigation.php) extends from the base Magento2 Navigation block for an efficient fallback strategy.
-  * it is used as the source for the virtualType declarations; this allows a clean and transparent integration.
+  * it is used as the source for the [virtualType declarations in the integration layer](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/frontend/di.xml); this allows a clean and transparent integration.
   * it uses CurrentApiResponseRegistryInterface and CurrentApiResponseViewRegistryInterface as dependencies in order to access the active request; if there is no active request - a new request is done in the `protected function _prepareLayout()`.
   * it is aware of the context (search, navigation, other page) based on the DI for ContextInterface;
   * more information on the dependencies is available in the [Facets:navigation wiki](https://github.com/boxalino/rtux-integration-magento2/wiki/Facets:-navigation)
