@@ -2,7 +2,8 @@ As base for an organic Magento2 integration, the [API accessor for facet](https:
 * clear url
 * select url
 * remove url
- These properties are not part of the API but they are set on model generation of the [ApiFacet](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php#L71)
+
+These properties are not part of the API but they are set on the [ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php#L71)
 
 In API-terms, a collection/list of facets is returned by the layout block with the accessor **bx-facets**.
 In the facets Layout Block, by declaring the model, it will be accessed in a Navigation block via [`$this->getBlock()->getModel();`](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Navigation.php#L57)
