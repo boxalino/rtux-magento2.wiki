@@ -1,6 +1,15 @@
 In order for the API request to happen, the [ApiSortingModelInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Listing/ApiSortingModelInterface.php) dependency that has to be declared **in the integration layer**.
 
 ## About 
+
+In a default Magento2 environment, the sort is described by 2 parameters: field (ex:price) and direction (ex:desc)
+As a recommended integration, we suggest to use a combined key field-direction for the sort field (ex: price-desc)
+The 2nd option will allow to have extended labels (ex: "Highest price first") as opposed to the generic "Price"
+
+The _ApiSortingModelInterface_ dependency is added with the integration repository
+The _ApiSorting_ is used as "model" for the Layout Block
+
+## Elements
 The ApiSortingModelInterface is used:
 
 1.  in the [API RequestTransformer](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/RequestTransformerAbstract.php#L275) in order to set/validate the sorting rule for the request.
