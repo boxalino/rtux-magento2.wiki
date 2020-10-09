@@ -55,6 +55,6 @@ When [the facet model is requested](https://github.com/boxalino/rtux-magento2/bl
  3. it creates the list of _active facets_
  4. it adds the [additional properties](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php#L73) for the facet value/filter item accessor 
 
-The provided [ApiFacet Model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php) is only in use if declared in the Layout Block "model" property. 
+The provided [ApiFacet Model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php) is only in use if declared in the Layout Block "model" property. More information on the [model wiki](https://github.com/boxalino/rtux-magento2/wiki/Model:-Facet-list).
 
 During the integration, it can be used as a base or entirely customized.
