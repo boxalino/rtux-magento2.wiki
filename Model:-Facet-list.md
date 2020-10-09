@@ -10,9 +10,17 @@ These properties are not part of the API but they are set on the [ApiFacet model
 In API-terms, a collection/list of facets is returned by the layout block with the accessor **bx-facets**.
 In the facets Layout Block, by declaring the model, it will be accessed in a Navigation block via [`$this->getBlock()->getModel();`](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Navigation.php#L57)
 
-Additionally, the [ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php) has access to:
+The provided [ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php) has access to:
 1. the list of [**filters**](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Navigation.php#L68)
 2. the list of [**active/selected filters**](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Navigation.php#L93)
 These 2 lists are being used by the Magento2 **renderer** and **state** children layout elements.
+
+## Accessor
+The accessor is declared as a dependency. 
+It is required by the [rtux-api-php](https://github.com/boxalino/rtux-api-php) library which facilitates the API integration.
+
+The accessor models in the rtux-api-php are the data-contracts for the standard Boxalino API response structures.
+Check the full list of properties for the [facet](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/Facet.php) and [facet value](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/FacetValue.php).
+
 
 **More information on the [Layered Navigation documentation](https://github.com/boxalino/rtux-magento2/wiki/Layered-Navigation)**
