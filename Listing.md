@@ -54,3 +54,8 @@ Based on the above motivation, the following block types can be re-used within t
 4. [API Sorter](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Sorting.php) can be used with the default Magento2 template (Magento_Catalog::product/list/toolbar/sorter.phtml). The active sorting options are accessed via the model [ApiSortingModelInterface](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiSorting.php) which accesses the Boxalino bx-sort accessor.
 5. [API Pager](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ProductList/Pager.php) extends the Magento2 theme pager and can be used with the default Magento2 template. Because Toolbar and Pager blocks have been isolated, some functions have been migrated.
 
+## API Accessor Models
+1. [API Entity Collection](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiEntityCollection.php) can be declared as a **model** for the bx-hits Layout Block
+2. [Sorting](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiSorting.php) has to be declared as a DI as [described in the wiki](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting)
+
+
