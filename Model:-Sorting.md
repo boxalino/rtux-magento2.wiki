@@ -1,3 +1,6 @@
+**The models part of the _framework layer_ can be used as they are or as parents for custom elements declared in the integration layer.**
+
+
 In order for the API request to happen, the [ApiSortingModelInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Listing/ApiSortingModelInterface.php) dependency that **has to be declared in the integration layer**.
 
 ## About 
