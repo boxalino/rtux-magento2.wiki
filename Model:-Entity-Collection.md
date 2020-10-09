@@ -1,3 +1,6 @@
+**The models part of the _framework layer_ can be used as they are or as parents for custom elements declared in the integration layer.**
+
+
 As base for an organic Magento2 integration, the [API accessor for blocks](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/Block.php) has been extended to support Magento2 layout XML elements:
 * type (the block definition)
 * name
