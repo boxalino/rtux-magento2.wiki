@@ -81,11 +81,6 @@ In the framework repository is provided the structure which is used:
   
   * used for [creating sorting options](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiSorting.php#L36) available for the integration
 
-## Integration
+## Requirements
 
-As seen in the [integration layer documentation](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting#integration):
-
-1. Declare the [DI preference](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L12) 
-2. Identify the desired frontend sorting options (field and label)
-3. Identify the Boxalino fields required for as data-source 
-4. [Add the sorting options as arguments](https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L13) to the model.
+Please check the [integration layer documentation](https://github.com/boxalino/rtux-integration-magento2/wiki/Sorting#integration).
