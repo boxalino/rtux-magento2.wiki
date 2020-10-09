@@ -2,12 +2,14 @@ In order for the API request to happen, the [ApiSortingModelInterface](https://g
 
 ## About 
 
-In a default Magento2 environment, the sort is described by 2 parameters: field (ex:price) and direction (ex:desc)
-As a recommended integration, we suggest to use a combined key field-direction for the sort field (ex: price-desc)
-The 2nd option will allow to have extended labels (ex: "Highest price first") as opposed to the generic "Price"
+In a default Magento2 environment, the sort is described by 2 parameters: field (ex:price) and direction (ex:desc).
 
-The _ApiSortingModelInterface_ dependency is added with the integration repository
-The _ApiSorting_ is used as "model" for the Layout Block
+As a recommended integration, we suggest to use a combined key field-direction for the sort field (ex: price-desc).
+
+The 2nd option will allow to have extended labels (ex: "Highest price first") as opposed to the generic "Price".
+
+The _ApiSortingModelInterface_ dependency is added with the integration repository.
+The _ApiSorting_ is used as "model" for the Layout Block.
 
 ## Elements
 The ApiSortingModelInterface is used:
