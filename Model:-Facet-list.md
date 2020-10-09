@@ -1,0 +1,1 @@
+**More information on the [Layered Navigation documentation](https://github.com/boxalino/rtux-magento2/wiki/Layered-Navigation)**
