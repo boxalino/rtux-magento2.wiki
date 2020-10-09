@@ -55,6 +55,8 @@ Lets consider the bellow **layout block structure**:
 
 By declaring the **model**, it will be accessed in a [ProductList block](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ListProduct.php) via [` $apiCollectionModel = $this->getBlock()->getModel();`](https://github.com/boxalino/rtux-magento2/blob/master/Block/Catalog/Product/ListProduct.php#L48)
 
+This will mock a Magento2 collection load with [the IDs](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiEntityCollection.php#L104) returned by the API.
+
 ## Requirements
 In order to create model classes, they should implement the [AccessorModelInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/AccessorModelInterface.php).
 
