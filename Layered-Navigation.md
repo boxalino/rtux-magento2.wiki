@@ -39,22 +39,6 @@ This can be achieved by extending the Filter block in order to decide what templ
 
 Check the integration guidelines for some generic samples.
 
-
-## Accessor
-
-The accessor is declared as a dependency. It is required by the [rtux-api-php](https://github.com/boxalino/rtux-api-php) library which facilitates the API integration.
-
-The accessor models in the rtux-api-php are the data-contracts for the standard Boxalino API response structures.
-Check the full list of properties for the [facet](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/Facet.php) and [facet value](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/FacetValue.php).
-
-Due to the complex nature of Magento2 filters (as seen in \Magento\Catalog\Model\Layer\Filter\Item) extra-properties are required:
- - remove url
- - select url
- - clear url
-
-These exist at the level of facet value/filter item and are part of the Magento2 [ApiFacetValue accessor](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/FacetValue.php). The properties are set with the use of the **model**.
-
-
 ## Model
 
 All Magento2 product attributes are available in the Boxalino data-index. Howether, there are some filter-naming rules:
