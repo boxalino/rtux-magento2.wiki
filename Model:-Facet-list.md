@@ -1,3 +1,5 @@
+**The models part of the _framework layer_ can be used as they are or as parents for custom elements declared in the integration layer.**
+
 As base for an organic Magento2 integration, the [API accessor for facet](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/Facet.php) and [facet value](https://github.com/boxalino/rtux-magento2/blob/master/Service/Api/Response/Accessor/FacetValue.php) has been extended to support other properties (similar to \Magento\Catalog\Model\Layer\Filter\Item):
 * clear url
 * select url
