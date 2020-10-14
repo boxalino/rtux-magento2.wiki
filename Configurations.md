@@ -15,3 +15,5 @@ Enabling the tracker will have no change in your setup. This is needed if the [T
 * When **"Use Development Data Index"** is enabled, the JSON request will have the parameters `"dev":true`; this will link your API request to the development data index available for your account. 
 
 > Keep in mind: The development data index access uses different ApiKey/ApiSecret/JS API Key credentials. Please use the credentials (dev=true or dev=false) as they have been provided.
+
+> Read more about [**the available Data Indexes**](https://github.com/boxalino/exporter-magento2/wiki/SOLR-data-indexes).
