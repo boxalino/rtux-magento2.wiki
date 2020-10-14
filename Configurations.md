@@ -17,3 +17,6 @@ Enabling the tracker will have no change in your setup. This is needed if the [T
 > Keep in mind: The development data index access uses different ApiKey/ApiSecret/JS API Key credentials. Please use the credentials (dev=true or dev=false) as they have been provided.
 
 > Read more about [**the available Data Indexes**](https://github.com/boxalino/exporter-magento2/wiki/SOLR-data-indexes).
+
+## Prerequisites
+Please make sure the required setup [initilization steps](https://github.com/boxalino/rtux-integration-magento2/wiki#before-you-start) have been done.
