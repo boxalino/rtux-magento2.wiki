@@ -12,6 +12,6 @@ The following requirements have to be met for a RealTimeUserExperience project:
 3. PHP Settings:
    * memory_limit : 2GB - same as the Magento 2 PHP memory_limit requirement;
 
-4. Other repositories
+4. Other [dependencies](https://github.com/boxalino/rtux-magento2/wiki/Dependencies)
    * [rtux-api-php](https://github.com/boxalino/rtux-api-php)
    * the Symfony libraries (for service contracts, dependency injection, etc) as seen on the [RealTimeUserExperienceApi list](https://github.com/boxalino/rtux-api-php/blob/master/composer.json#L23)
