@@ -10,3 +10,6 @@ Before continuing, make sure that:
 3. the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
 
 For the technical reference of the API, please check the [rtux-api-php wiki](https://github.com/boxalino/rtux-api-php/wiki)
+
+## Prerequisites
+Before installing the repository, please check the [Dependencies](https://github.com/boxalino/rtux-magento2/wiki/Dependencies) and [Requirements](https://github.com/boxalino/rtux-magento2/wiki/Requirements)
