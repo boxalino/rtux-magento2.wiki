@@ -28,5 +28,4 @@ codeception/codeception 2.4.5 requires symfony/event-dispatcher >=2.7 <5.0
 and symfony/http-kernel requires symfony/event-dispatcher ^4
 
 ### Magento 2.3.5
-Use latest version available
-`composer require boxalino/rtux-api-php:2.3.4`
+`composer require boxalino/rtux-api-php:2.3.4` (or later)
