@@ -24,8 +24,13 @@ existing lib versions for symfony/debug and symfony/event-dispatcher does not al
 `composer require boxalino/rtux-api-php:2.3.4-p2`
 
 #### Explanation:
-codeception/codeception 2.4.5 requires symfony/event-dispatcher >=2.7 <5.0 
-and symfony/http-kernel requires symfony/event-dispatcher ^4
+* magento/magento2-base 2.3.4-p2 requires symfony/event-dispatcher ~4.1.0|~4.2.0|~4.3.0 
+* allowed versions of symfony/event-dispatcher are [compatible](https://packagist.org/packages/symfony/event-dispatcher#v4.3.11) with symfony/http-foundation: ^3.4|^4.0 
+   * At edit time, M2.3.4-p2 uses event-foundation v5.1.7 ; downgrading it will still be compatible.
+* rtux-api-php has a dependency on symfony/http-kernel; versions ^4 require symfony/event-dispatcher ^4.4 which is not compatible with the above;
+   *  _using a smaller version for http-kernel will also allow a lesser version of symfony/event-dispatcher_
+   *  older http-kernel versions require to downgrade the symfony/event-dispatcher dependency
+
 
 ### Magento 2.3.5
 `composer require boxalino/rtux-api-php:2.3.4` (or later)
