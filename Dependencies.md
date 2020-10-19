@@ -32,7 +32,7 @@ existing lib versions for symfony/debug and symfony/event-dispatcher does not al
    *  solution: _using a downgraded version for http-kernel_
       * contextual: downgraded http-kernel require to downgrade the symfony/event-dispatcher dependency
 
-proposed solution: 
+_Proposed solution:_ 
 1. downgrade symfony/http-foundation in M2.3.4-p2 project
 2. install repository
 
