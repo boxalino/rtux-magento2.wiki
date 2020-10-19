@@ -15,7 +15,7 @@ Please follow the steps matching your environment details.
 updating allure - allows for symfony/http-foundation ^3.0 ^4.0 ^2.0
 existing lib versions for symfony/debug and symfony/event-dispatcher does not allow other kernel/http-foundation versions
 
-### Magento 2.3.3 - 2.3.4
+### Magento 2.3.3-2.3.4
 #### Prerequisites:
 1. Update to PHP 7.2
 2. `composer require symfony/http-foundation:4.4.15` 
