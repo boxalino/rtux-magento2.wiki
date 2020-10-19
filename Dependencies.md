@@ -34,7 +34,7 @@ existing lib versions for symfony/debug and symfony/event-dispatcher does not al
 
 _Proposed solution:_ 
 1. downgrade symfony/http-foundation in M2.3.4-p2 project
-2. install repository
+2. require boxalino/rtux-api-php:2.3.4-p2
 
 
 ### Magento 2.3.5
