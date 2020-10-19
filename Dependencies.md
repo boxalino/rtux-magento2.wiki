@@ -18,10 +18,10 @@ existing lib versions for symfony/debug and symfony/event-dispatcher does not al
 ### Magento 2.3.3 - 2.3.4
 #### Prerequisites:
 1. Update to PHP 7.2
-2. `composer require symfony/event-dispatcher:4.4.15` (or more recent)
+2. `composer require symfony/http-foundation:4.4.15` 
 
 #### Setup:
-`composer require boxalino/rtux-api-php:2.3.4`
+`composer require boxalino/rtux-api-php:2.3.4-p2`
 
 #### Explanation:
 codeception/codeception 2.4.5 requires symfony/event-dispatcher >=2.7 <5.0 
