@@ -30,7 +30,7 @@ existing lib versions for symfony/debug and symfony/event-dispatcher does not al
 * rtux-api-php has a dependency on symfony/http-kernel; 
    * http-kernel ^4 require symfony/event-dispatcher ^4.4 - not compatible with the above;
    *  solution: _using a downgraded version for http-kernel_
-      * contextual: downgraded http-kernel require to downgrade the symfony/event-dispatcher dependency
+      * contextual: downgraded http-kernel require to downgrade the symfony/http-foundation dependency
 
 _Proposed solution:_ 
 1. downgrade symfony/http-foundation in M2.3.4-p2 project
