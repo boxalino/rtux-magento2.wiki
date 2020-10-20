@@ -26,7 +26,7 @@ existing lib versions for symfony/debug and symfony/event-dispatcher does not al
 #### Explanation:
 * magento/magento2-base 2.3.4-p2 requires symfony/event-dispatcher ~4.1.0|~4.2.0|~4.3.0 
 * the required versions of symfony/event-dispatcher are [**compatible**](https://packagist.org/packages/symfony/event-dispatcher#v4.3.11) with **symfony/http-foundation: ^3.4|^4.0**
-   * At edit time,  event-foundation _is locked up at_v5.1.7 (latest version available) ; _a ^4 version is compatible with the rest of composer dependencies._
+   * At edit time,  event-foundation _is locked up at_ v5.1.7 (latest version available) ; _a ^4 version is compatible with the rest of composer dependencies._
 * rtux-api-php has a dependency on symfony/http-kernel; 
    * http-kernel ^4 require symfony/event-dispatcher ^4.4 - not compatible with the above;
    *  solution: _using a downgraded version for http-kernel_
