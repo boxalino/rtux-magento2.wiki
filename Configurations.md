@@ -10,9 +10,9 @@ Enabling the tracker will have no change in your setup. This is needed if the [T
 
 #### REST API tab
 * The **REST API URL** can be left empty. It will be set to r-st/main depending on the "Use development index" configurations in use.
-* When **Test mode** (test flag) is enabled, the JSON request will have the parameters `"test":true` set; in this mode - the JSON request is logged and the tracker debug mode is activated.
+* When **Test mode** **(test flag)** is enabled, the JSON request will have the parameters `"test":true` set; in this mode - the JSON request is logged and the tracker debug mode is activated.
 * The **JS API Key** is provided by Boxalino; this is an API key for the "PUBLIC_NARRATIVE" domain. This is the API key that will allow your setup to make the [Autocomplete JS requests](https://github.com/boxalino/rtux-integration-magento2/wiki/Autocomplete-(JS))
-* When **"Use Development Data Index"** (dev flag) is enabled, the JSON request will have the parameters `"dev":true`; this will link your API request to the development data index available for your account. 
+* When **"Use Development Data Index"** **(dev flag)** is enabled, the JSON request will have the parameters `"dev":true`; this will link your API request to the development data index available for your account. 
 
 > Keep in mind: The development data index access uses different ApiKey/ApiSecret/JS API Key credentials. Please use the credentials (dev=true or dev=false) as they have been provided.
 
