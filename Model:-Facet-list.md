@@ -25,10 +25,10 @@ Check the full list of properties for the [facet](https://github.com/boxalino/rt
 **More information on the [Layered Navigation documentation](https://github.com/boxalino/rtux-magento2/wiki/Layered-Navigation)**
 
 ## OPTIONS
-1. Facet options delimiter
+### 1. Facet options delimiter
 The delimeter for multiple selected facet options is configurable in the _integration layer_ as seen here https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L52
 
-2. Multiselect facets
+### 2. Multiselect facets
 This allows the user to select multiple facet values from the layered navigation.
 Technically, the facet options are divided with the use of the delimiter (#1).
 As presented in [the ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php#L189), a property **allowMultiselect** must be defined on the facet.
@@ -40,6 +40,16 @@ As presented in [the ApiFacet model](https://github.com/boxalino/rtux-magento2/b
          * false : the products that have either of the selected facet options will be returned
     * Save facet, Test & Publish (if test=false)
 
+### 3. Range facets
+The most generic range facet is the _price facet_ (field: _discountedPrice_)
+The following properties must be configured in Intelligence Admin:
+    * from the _Parameters tab_:
+        * _numerical_ = true
+        * _range_ = true
+        * _boundsOnly_ = true
+    * from the _Advanced tab_:
+        * _rangeFromField_ - the facet name as to appear in URL (ex: min-price)
+        * _rangeToField_  - the facet name as to appear in URL (ex: max-price)
 
 ## Facets in Intelligence Admin
 With the move towards the API integration, all desired facets must be declared in [**Intelligence Admin**](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#facets)
