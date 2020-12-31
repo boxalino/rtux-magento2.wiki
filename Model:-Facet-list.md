@@ -43,13 +43,13 @@ As presented in [the ApiFacet model](https://github.com/boxalino/rtux-magento2/b
 ### 3. Range facets
 The most generic range facet is the _price facet_ (field: _discountedPrice_)
 The following properties must be configured in Intelligence Admin:
-    * from the _Parameters tab_:
-        * _numerical_ = true
-        * _range_ = true
-        * _boundsOnly_ = true
-    * from the _Advanced tab_:
-        * _rangeFromField_ - the facet name as to appear in URL (ex: min-price)
-        * _rangeToField_  - the facet name as to appear in URL (ex: max-price)
+ * from the _Parameters tab_:
+    * _numerical_ = true
+    * _range_ = true
+    * _boundsOnly_ = true
+ * from the _Advanced tab_:
+    * _rangeFromField_ - the facet name as to appear in URL (ex: min-price)
+    * _rangeToField_  - the facet name as to appear in URL (ex: max-price)
 
 ## Facets in Intelligence Admin
 With the move towards the API integration, all desired facets must be declared in [**Intelligence Admin**](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#facets)
