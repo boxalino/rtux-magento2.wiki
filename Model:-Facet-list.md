@@ -22,5 +22,28 @@ It is required by the [rtux-api-php](https://github.com/boxalino/rtux-api-php) l
 The accessor models in the rtux-api-php are the data-contracts for the standard Boxalino API response structures.
 Check the full list of properties for the [facet](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/Facet.php) and [facet value](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/FacetValue.php).
 
-
 **More information on the [Layered Navigation documentation](https://github.com/boxalino/rtux-magento2/wiki/Layered-Navigation)**
+
+## OPTIONS
+1. Facet options delimiter
+The delimeter for multiple selected facet options is configurable in the _integration layer_ as seen here https://github.com/boxalino/rtux-integration-magento2/blob/master/etc/di.xml#L52
+
+2. Multiselect facets
+This allows the user to select multiple facet values from the layered navigation.
+Technically, the facet options are divided with the use of the delimiter (#1).
+As presented in [the ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php#L189), a property **allowMultiselect** must be defined on the facet.
+    * Go to Intelligence Admin >> Merchandising >> Facets
+    * Open the facet, go to _Advanced tab_
+    * Add a new property : **allowMultiselect** with value **true**
+    * From the _Parameters tab_, set a value for **andSelectedValues** : 
+         * true : only the products that have all the selected options set will be returned
+         * false : the products that have either of the selected facet options will be returned
+    * Save facet, Test & Publish (if test=false)
+
+
+## Facets in Intelligence Admin
+With the move towards the API integration, all desired facets must be declared in [**Intelligence Admin**](https://github.com/boxalino/rtux-integration-magento2/wiki/Boxalino-Intelligence-Admin#facets)
+
+### Documentation
+Check the public wiki page on what every configuration option means:
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716345/Facets
