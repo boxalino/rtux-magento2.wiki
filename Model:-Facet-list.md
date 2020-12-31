@@ -32,13 +32,13 @@ The delimeter for multiple selected facet options is configurable in the _integr
 This allows the user to select multiple facet values from the layered navigation.
 Technically, the facet options are divided with the use of the delimiter (#1).
 As presented in [the ApiFacet model](https://github.com/boxalino/rtux-magento2/blob/master/Model/Response/Content/ApiFacet.php#L189), a property **allowMultiselect** must be defined on the facet.
-    * Go to Intelligence Admin >> Merchandising >> Facets
-    * Open the facet, go to _Advanced tab_
-    * Add a new property : **allowMultiselect** with value **true**
-    * From the _Parameters tab_, set a value for **andSelectedValues** : 
-         * true : only the products that have all the selected options set will be returned
-         * false : the products that have either of the selected facet options will be returned
-    * Save facet, Test & Publish (if test=false)
+ * Go to Intelligence Admin >> Merchandising >> Facets
+ * Open the facet, go to _Advanced tab_
+ * Add a new property : **allowMultiselect** with value **true**
+ * From the _Parameters tab_, set a value for **andSelectedValues** : 
+    * true : only the products that have all the selected options set will be returned
+    * false : the products that have either of the selected facet options will be returned
+ * Save facet, Test & Publish (if test=false)
 
 ### 3. Range facets
 The most generic range facet is the _price facet_ (field: _discountedPrice_)
