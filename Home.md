@@ -13,3 +13,7 @@ For the technical reference of the API, please check the [rtux-api-php wiki](htt
 
 ## Prerequisites
 Before installing the repository, please check the [Dependencies](https://github.com/boxalino/rtux-magento2/wiki/Dependencies) and [Requirements](https://github.com/boxalino/rtux-magento2/wiki/Requirements)
+
+## Documentation
+Check the API integration options available for Magento 2
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/392396801/Magento+2
