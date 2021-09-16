@@ -15,3 +15,8 @@ The following requirements have to be met for a RealTimeUserExperience project:
 4. Other [dependencies](https://github.com/boxalino/rtux-magento2/wiki/Dependencies)
    * [rtux-api-php](https://github.com/boxalino/rtux-api-php)
    * the Symfony libraries (for service contracts, dependency injection, etc) as seen on the [RealTimeUserExperienceApi list](https://github.com/boxalino/rtux-api-php/blob/master/composer.json#L23)
+
+
+## Compatibility
+Tag >1.4.0 are compatible with Magento 2.3.x
+Tag >2.2.0 are compatible with Magento 2.4.3 and beyond
