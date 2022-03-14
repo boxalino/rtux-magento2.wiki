@@ -31,7 +31,13 @@ The Magento2 request parameters used for listing, sorting, view, etc have been c
 
 ### Request Filters
 
-There is a list of generic filters applied for most requests (visibility, category, status, etc) which are located in the [ContextTrait](ContextTrait). The values are defined in the contexts.
+There is a list of generic filters applied for most requests (visibility, category, status, etc) which are located in the [ContextTrait](ContextTrait). The values are defined in the [*request contexts*](https://github.com/boxalino/rtux-api-php/tree/master/src/Framework/Request)
+
+
+### Request Contexts
+
+The request contexts are used at the level of the M2 Block to identify the structure of the API request. In the integration guidelines, this  is described under the "Implement the Boxalino RTUX API ContextInterface" step, for any feature.
+https://github.com/boxalino/rtux-api-php/wiki/Request
 
 
 ***
