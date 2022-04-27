@@ -30,7 +30,7 @@ The blocks provided under the [LayeredNavigation](https://github.com/boxalino/rt
   * creates the filter collection; it [selects the filters](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/Navigation.php#L76) that have **"position":"left"** defined
   * sets the active filters for the state child 
 
-> Additional options are available for _Navigation_ block: with position configured on facets in IA or without. Use the appropriate block **type** in your Layout Block.
+> Additional options are available for _Navigation_ block: displaying only facets which have _position_ property defined in IA ([NavigationPosition block](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/NavigationPosition.php)) or display all facets from the bx-facets API response ([NavigationGeneric block](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/NavigationGeneric.php)). Use the appropriate block **type** value in your Layout Block.
 
 3. [Boxalino\RealTimeUserExperience\Block\LayeredNavigation\Layer\State](https://github.com/boxalino/rtux-magento2/blob/master/Block/LayeredNavigation/Layer/State.php) handles the active/selected filters.
 
