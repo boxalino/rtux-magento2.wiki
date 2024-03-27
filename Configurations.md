@@ -8,6 +8,9 @@ Boxalino Account Name, ApiKey and the ApiSecret are provided by Boxalino on your
 #### Tracker tab
 Enabling the tracker will have no change in your setup. This is needed if the [Tracker integration](https://github.com/boxalino/rtux-integration-magento2/wiki/Tracker) has been done.
 
+#### RTI tab
+Enabling the RTI is recommended when there are RTI integration use-cases. It requires for the tracker to be enabled as well.
+
 #### REST API tab
 * The **REST API URL** can be left empty. It will be set to r-st/main depending on the "Use development index" configurations in use.
 * When **Test mode** **(test flag)** is enabled, the JSON request will have the parameters `"test":true` set; in this mode - the JSON request is logged and the tracker debug mode is activated.
