@@ -1,3 +1,12 @@
+# 4.1
+## Tracking
+The tracking script bav2.min.js is included in the html of the page
+https://github.com/boxalino/rtux-magento2/blob/4.1.0/view/frontend/templates/js.phtml
+
+For this purpose, update the integration layer JS by removing `$.boxalino.rtuxApiHelper.addTracker();` 
+https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiTracker.js
+
+
 #  3.0.0
 ### Configuration
 The configuration path have been [updated from camelCase to snake_case](https://github.com/boxalino/rtux-magento2/commit/f1b6716a677b2f392e635aacc8822f3c16130c8a). The new keys are: `apiKey` -> `api_key`, `apiSecret` -> `api_secret`, `apiServerKey` -> `api_server_key`. This change will allow to convert configuration paths to environment variable names.
