@@ -1,1 +1,1 @@
-© 2021 Boxalino AG | Real Time User Experience API | Magento2
+© 2024 Boxalino AG | Real Time User Experience API | Magento2
