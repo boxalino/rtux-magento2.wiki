@@ -9,6 +9,10 @@ https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/
 ## API Request endpoint
 The API request endpoint is updated from main.<platform>.com to `main-gw1.wi-platform-cloud.com`.
 
+# 4.0.1
+## RTI
+The RTI integration can be activated by updating the admin configurations.
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/926023683/RTI+Real-Time+Injections
 
 #  3.0.0
 ### Configuration
