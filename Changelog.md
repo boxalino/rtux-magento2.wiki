@@ -6,6 +6,12 @@ https://github.com/boxalino/rtux-magento2/blob/4.1.0/view/frontend/templates/js.
 For this purpose, update the integration layer JS by removing `$.boxalino.rtuxApiHelper.addTracker();` 
 https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiTracker.js
 
+### Tracking resources
+The endpoints for tracking&RTI on **production** have been updated. 
+* `//track.bx-cloud.com/static/bav2.min.js` to `//bx-cdn.com/static/bav2.min.js`
+* `//track.bx-cloud.com/static/rti.min.js` to `//bx-cdn.com/static/rti.min.js`
+The [domains are updated organically in the plugin templates.](https://github.com/boxalino/rtux-magento2/blob/4.1.0/view/frontend/templates/js.phtml)
+
 ## API Request endpoint
 The API request endpoint is updated from `main.<platform>.com` to `main-gw1.wi-platform-cloud.com`.
 
