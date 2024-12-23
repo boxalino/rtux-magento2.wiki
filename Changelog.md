@@ -7,7 +7,7 @@ For this purpose, update the integration layer JS by removing `$.boxalino.rtuxAp
 https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiTracker.js
 
 ## API Request endpoint
-The API request endpoint is updated from main.<platform>.com to `main-gw1.wi-platform-cloud.com`.
+The API request endpoint is updated from `main.<platform>.com` to `main-gw1.wi-platform-cloud.com`.
 
 # 4.0.1
 ## RTI
