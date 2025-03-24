@@ -1,3 +1,9 @@
+# 4.1.5
+## API Request (Facets)
+The configured product attribute position is added to the API request. This facilitates providing same order details for the facets as configured in your Magento2 project.
+
+Review the integration laywer for any rewrites of the [`public function getFacetRequestProperties(string $propertyName) : array`](https://github.com/boxalino/rtux-magento2/blob/4.1.5/Model/Api/Context/ListingContextFilterablePropertiesTrait.php#L76)
+
 # 4.1
 ## Tracking
 The tracking script bav2.min.js is included in the html of the page
