@@ -1,3 +1,13 @@
+# 5.0.0
+## Tracking
+This major contains adjustments for the tracking script flow, for the scenario when the Cookie Restriction Mode is enabled.
+
+Review your Boxalino tracking integration to be in accordance with the changes in:
+1. The generic [tracking configuration in js.phtml](https://github.com/boxalino/rtux-magento2/blob/master/view/frontend/templates/js.phtml). This template is only used when [integrated in default.xml in the integration layer](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/layout/default.xml#L11)
+2. The tracking component in your own integration layer - [rtuxApiTracker.js](https://github.com/boxalino/rtux-integration-magento2/blob/master/view/frontend/web/js/rtuxApiTracker.js)
+
+Full change commit for this update [is available here](https://github.com/boxalino/rtux-magento2/commit/37624d6fe33255162de71a8d308e5742fab218e7)
+
 # 4.1.5
 ## API Request (Facets)
 The configured product attribute position is added to the API request. This facilitates providing same order details for the facets as configured in your Magento2 project.
