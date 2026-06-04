@@ -10,6 +10,7 @@ Enabling the tracker will have no change in your setup. This is needed if the [T
 
 #### RTI tab
 Enabling the RTI is recommended when there are RTI integration use-cases. It requires for the tracker to be enabled as well.
+* The **RTI locked** configuration lets you disable _reviewing test configurations_ on your environment. Particularly valuable if you want to lock production setup.
 
 #### REST API tab
 * The **REST API URL** can be left empty. It will be set to r-st/main depending on the "Use development index" configurations in use.
